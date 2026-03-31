@@ -1,4 +1,4 @@
-# QA Video Auto Label Software
+# Video Auto Label Software
 
 QA Video Auto Label Software is a Windows Forms application built in C# that scans a video file, samples every X frame, sends those sampled frames to a Python-based detection helper, and logs the results to a CSV file.
 
